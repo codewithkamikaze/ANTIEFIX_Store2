@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Grid Pricing Table</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: sans-serif; padding: 2rem; background: #05305a; }
+    h1 { text-align: center; margin-bottom: 1rem; color: #0de089a4; }
+
+    .pricing {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .plan {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .plan-header {
+      background: #0de089a4;
+      color: #05305a;
+      padding: 1rem;
+      text-align: center;
+      font-weight: bold; 
+      
+    }
+    .plan-price {
+      font-size: 2rem;
+      margin: 1rem 0;
+      text-align: center;
+    }
+    .plan-features {
+      flex: 1;
+      list-style: none;
+      padding: 1rem;
+    }
+    .plan-features li {
+      padding: 0.5rem 0;
+      border-bottom: 1px solid #eee;
+    }
+    .plan-features li:last-child { border-bottom: none; }
+    .plan-cta {
+      background: #0de089a4;
+      color: #05305a;
+      text-align: center;
+      padding: 1rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    @media (max-width: 768px) {
+      .pricing { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Our Pricing Plans</h1>
+  <div class="pricing">
+    <div class="plan">
+      <div class="plan-header">Combination Wrench Set</div>
+      <div class="plan-price">$15</div>
+      <img src="1692261194.png" alt="CWS" title="CWS" style="width: 310px; height: auto">
+      <ul class="plan-features">
+        <li>Item 1</li>
+        <li>Pcs: 12 at box</li>
+        <li>Available: 22pcs</li>
+      </ul>
+      <a href="#" class="plan-cta">Get It with discount 10%</a>
+    </div>
+    <div class="plan">
+      <div class="plan-header">Socket</div>
+      <div class="plan-price">$1.2</div>
+      <img src="OIP.jfif" alt="">
+      <ul class="plan-features">
+        <li>Item 2</li>
+        <li>Pcs: 10 at box</li>
+        <li>Available: 252pcs</li>
+      </ul>
+      <a href="#" class="plan-cta">Get It with discount 10%</a>
+    </div>
+    <div class="plan">
+      <div class="plan-header">Pliers</div>
+      <div class="plan-price">$10</div>
+      <img src="1695717202.jpg" alt="Pliers" title="Pliers" style="width: 100%; height: auto ;">
+      <ul class="plan-features">
+        <li>Item 3</li>
+        <li>pcs: 12 at box</li>
+        <li>Available: 122pcs</li>
+      </ul>
+      <a href="#" class="plan-cta">Get It with discount 10%</a>
+    </div>
+   <a href="../index.html">Go Back.</a>
+
+  </div>
+</body>
+</html>
